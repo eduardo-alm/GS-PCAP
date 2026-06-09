@@ -1,7 +1,7 @@
 # MISSAO
 
 nome_missao = "Space Guardian Alpha"
-nome_equipe = "RM: 570374ENEJOTA"
+nome_equipe = "ENEJOTA"
 
 dados_missao = [
     [24, 92, 88, 96, 90],
